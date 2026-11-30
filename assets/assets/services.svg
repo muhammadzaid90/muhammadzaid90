@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <rect width="1200" height="520" fill="#000000"/>
+
+  <text x="600" y="52" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="4">WHAT I <tspan fill="#FFD600">BUILD</tspan></text>
+  <rect x="540" y="66" width="120" height="4" rx="2" fill="#FFD600"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+
+    <!-- card 1 -->
+    <g transform="translate(30,100)">
+      <rect width="360" height="190" rx="14" fill="#0d0d0d" stroke="#FFD600" stroke-opacity="0.3"/>
+      <rect width="360" height="190" rx="14" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="110 1000">
+        <animate attributeName="stroke-dashoffset" from="0" to="-1110" dur="6s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="56" cy="62" r="28" fill="#FFD600"/>
+      <text x="56" y="69" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="800" fill="#000000">&lt;/&gt;</text>
+      <text x="100" y="70" font-size="22" font-weight="700" fill="#FFFFFF">Web Applications</text>
+      <text x="30" y="125" font-size="17" fill="#BBBBBB">Fast, secure, scalable apps</text>
+      <text x="30" y="150" font-size="17" fill="#BBBBBB">built around your needs</text>
+    </g>
+
+    <!-- card 2 -->
+    <g transform="translate(420,100)">
+      <rect width="360" height="190" rx="14" fill="#0d0d0d" stroke="#FFD600" stroke-opacity="0.3"/>
+      <rect width="360" height="190" rx="14" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="110 1000">
+        <animate attributeName="stroke-dashoffset" from="0" to="-1110" dur="6s" begin="1s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="56" cy="62" r="28" fill="#FFD600"/>
+      <text x="56" y="70" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="22" font-weight="800" fill="#000000">UI</text>
+      <text x="100" y="70" font-size="22" font-weight="700" fill="#FFFFFF">Websites &amp; Landing</text>
+      <text x="30" y="125" font-size="17" fill="#BBBBBB">Modern, responsive and</text>
+      <text x="30" y="150" font-size="17" fill="#BBBBBB">SEO-friendly design</text>
+    </g>
+
+    <!-- card 3 -->
+    <g transform="translate(810,100)">
+      <rect width="360" height="190" rx="14" fill="#0d0d0d" stroke="#FFD600" stroke-opacity="0.3"/>
+      <rect width="360" height="190" rx="14" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="110 1000">
+        <animate attributeName="stroke-dashoffset" from="0" to="-1110" dur="6s" begin="2s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="56" cy="62" r="28" fill="#FFD600"/>
+      <text x="56" y="69" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="800" fill="#000000">APP</text>
+      <text x="100" y="70" font-size="22" font-weight="700" fill="#FFFFFF">Mobile Apps</text>
+      <text x="30" y="125" font-size="17" fill="#BBBBBB">Android &amp; iOS apps with</text>
+      <text x="30" y="150" font-size="17" fill="#BBBBBB">smooth user experience</text>
+    </g>
+
+    <!-- card 4 -->
+    <g transform="translate(30,310)">
+      <rect width="360" height="190" rx="14" fill="#0d0d0d" stroke="#FFD600" stroke-opacity="0.3"/>
+      <rect width="360" height="190" rx="14" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="110 1000">
+        <animate attributeName="stroke-dashoffset" from="0" to="-1110" dur="6s" begin="3s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="56" cy="62" r="28" fill="#FFD600"/>
+      <text x="56" y="69" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="800" fill="#000000">API</text>
+      <text x="100" y="70" font-size="22" font-weight="700" fill="#FFFFFF">Backend &amp; APIs</text>
+      <text x="30" y="125" font-size="17" fill="#BBBBBB">Reliable servers, databases</text>
+      <text x="30" y="150" font-size="17" fill="#BBBBBB">and integrations</text>
+    </g>
+
+    <!-- card 5 -->
+    <g transform="translate(420,310)">
+      <rect width="360" height="190" rx="14" fill="#0d0d0d" stroke="#FFD600" stroke-opacity="0.3"/>
+      <rect width="360" height="190" rx="14" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="110 1000">
+        <animate attributeName="stroke-dashoffset" from="0" to="-1110" dur="6s" begin="4s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="56" cy="62" r="28" fill="#FFD600"/>
+      <text x="56" y="70" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="22" font-weight="800" fill="#000000">AI</text>
+      <text x="100" y="70" font-size="22" font-weight="700" fill="#FFFFFF">AI &amp; Automation</text>
+      <text x="30" y="125" font-size="17" fill="#BBBBBB">Chatbots and workflows</text>
+      <text x="30" y="150" font-size="17" fill="#BBBBBB">that save you hours</text>
+    </g>
+
+    <!-- card 6 -->
+    <g transform="translate(810,310)">
+      <rect width="360" height="190" rx="14" fill="#0d0d0d" stroke="#FFD600" stroke-opacity="0.3"/>
+      <rect width="360" height="190" rx="14" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="110 1000">
+        <animate attributeName="stroke-dashoffset" from="0" to="-1110" dur="6s" begin="5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="56" cy="62" r="28" fill="#FFD600"/>
+      <text x="56" y="69" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="800" fill="#000000">FIX</text>
+      <text x="100" y="70" font-size="22" font-weight="700" fill="#FFFFFF">Fixes &amp; Upgrades</text>
+      <text x="30" y="125" font-size="17" fill="#BBBBBB">Bug fixing, speed tuning</text>
+      <text x="30" y="150" font-size="17" fill="#BBBBBB">and ongoing maintenance</text>
+    </g>
+  </g>
+</svg>
