@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
-  <rect width="1200" height="240" fill="#000000"/>
-
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <text x="600" y="70" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="3">LET'S BUILD SOMETHING <tspan fill="#FFD600">GREAT</tspan>
-      <animate attributeName="opacity" values="1;0.6;1" dur="3s" repeatCount="indefinite"/>
-    </text>
-    <text x="600" y="108" font-size="18" fill="#BBBBBB">Message me on WhatsApp or email and let's talk about your project</text>
-  </g>
-
-  <path fill="#FFD600" fill-opacity="0.35" d="M0 150 Q150 110 300 150 T600 150 T900 150 T1200 150 T1500 150 T1800 150 L1800 240 L0 240 Z">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <style>
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+    .bt{animation:g 3s ease-in-out infinite}
+    @keyframes g{50%{opacity:.6}}
+  </style>
+  <rect width="1200" height="260" fill="#000"/>
+  <text class="bt" x="600" y="78" font-size="40" font-weight="800" fill="#fff" letter-spacing="3">LET'S BUILD SOMETHING <tspan fill="#FFD600">GREAT</tspan></text>
+  <text x="600" y="118" font-size="18" fill="#bbb">Message me on WhatsApp or email and let's talk about your project</text>
+  <path fill="#FFD600" fill-opacity="0.35" d="M0 160 Q150 120 300 160 T600 160 T900 160 T1200 160 T1500 160 T1800 160 L1800 260 L0 260 Z">
     <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite"/>
   </path>
-  <path fill="#FFD600" fill-opacity="0.9" d="M0 180 Q150 145 300 180 T600 180 T900 180 T1200 180 T1500 180 T1800 180 L1800 240 L0 240 Z">
+  <path fill="#FFD600" fill-opacity="0.9" d="M0 195 Q150 160 300 195 T600 195 T900 195 T1200 195 T1500 195 T1800 195 L1800 260 L0 260 Z">
     <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="6s" repeatCount="indefinite"/>
   </path>
 </svg>
