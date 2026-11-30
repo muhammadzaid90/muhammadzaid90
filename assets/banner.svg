@@ -1,144 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
   <defs>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#FFD600" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#FFD600" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFD600" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFD600" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#FFD600" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#000000"/>
-      <stop offset="0.5" stop-color="#FFD600"/>
-      <stop offset="1" stop-color="#000000"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#FFD600" stroke-opacity="0.09"/>
-    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFD600" stroke-opacity="0.09"/></pattern>
+    <radialGradient id="glow"><stop offset="0" stop-color="#FFD600" stop-opacity="0.5"/><stop offset="1" stop-color="#FFD600" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sweep"><stop offset="0" stop-color="#FFD600" stop-opacity="0"/><stop offset="0.5" stop-color="#FFD600" stop-opacity="0.2"/><stop offset="1" stop-color="#FFD600" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bar"><stop offset="0" stop-color="#000000"/><stop offset="0.5" stop-color="#FFD600"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <clipPath id="nm"><rect x="60" y="80" width="0" height="100"><animate attributeName="width" from="0" to="820" dur="1.6s" fill="freeze"/></rect></clipPath>
   </defs>
 
-  <rect width="1200" height="380" fill="#000000"/>
+  <rect width="1200" height="400" fill="#000000"/>
 
-  <!-- moving grid -->
   <g>
-    <rect x="-40" y="-40" width="1280" height="460" fill="url(#grid)"/>
+    <rect x="-40" y="-40" width="1280" height="480" fill="url(#grid)"/>
     <animateTransform attributeName="transform" type="translate" from="0 0" to="40 40" dur="3s" repeatCount="indefinite"/>
   </g>
 
-  <!-- light sweep -->
-  <rect x="-300" y="0" width="300" height="380" fill="url(#sweep)">
+  <rect x="-300" y="0" width="300" height="400" fill="url(#sweep)">
     <animate attributeName="x" from="-300" to="1200" dur="5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- avatar glow -->
-  <circle cx="990" cy="190" r="190" fill="url(#glow)">
-    <animate attributeName="r" values="160;210;160" dur="4s" repeatCount="indefinite"/>
-  </circle>
+  <!-- avatar -->
+  <circle cx="1000" cy="200" r="190" fill="url(#glow)"><animate attributeName="r" values="160;210;160" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="200" r="90" fill="none" stroke="#FFD600" stroke-width="2"><animate attributeName="r" from="90" to="190" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" from="0.6" to="0" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="200" r="90" fill="none" stroke="#FFD600" stroke-width="2"><animate attributeName="r" from="90" to="190" dur="3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" from="0.6" to="0" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="200" r="118" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="6 14"><animateTransform attributeName="transform" type="rotate" from="0 1000 200" to="360 1000 200" dur="14s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="200" r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="60 580"><animateTransform attributeName="transform" type="rotate" from="360 1000 200" to="0 1000 200" dur="6s" repeatCount="indefinite"/></circle>
+  <g><circle cx="1000" cy="78" r="7" fill="#FFD600"/><animateTransform attributeName="transform" type="rotate" from="0 1000 200" to="360 1000 200" dur="8s" repeatCount="indefinite"/></g>
+  <circle cx="1000" cy="200" r="86" fill="#0b0b0b" stroke="#FFD600" stroke-width="4"/>
+  <text x="1000" y="224" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#FFD600">MZ</text>
 
-  <!-- pulse rings -->
-  <circle cx="990" cy="190" r="90" fill="none" stroke="#FFD600" stroke-width="2">
-    <animate attributeName="r" from="90" to="190" dur="3s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" from="0.6" to="0" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="990" cy="190" r="90" fill="none" stroke="#FFD600" stroke-width="2">
-    <animate attributeName="r" from="90" to="190" dur="3s" begin="1.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" from="0.6" to="0" dur="3s" begin="1.5s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- spinning outer ring -->
-  <circle cx="990" cy="190" r="118" fill="none" stroke="#FFD600" stroke-width="3" stroke-dasharray="6 14">
-    <animateTransform attributeName="transform" type="rotate" from="0 990 190" to="360 990 190" dur="14s" repeatCount="indefinite"/>
-  </circle>
-  <!-- counter-spinning arc ring -->
-  <circle cx="990" cy="190" r="102" fill="none" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="2" stroke-dasharray="60 580">
-    <animateTransform attributeName="transform" type="rotate" from="360 990 190" to="0 990 190" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <!-- orbiting dot -->
-  <g>
-    <circle cx="990" cy="68" r="7" fill="#FFD600"/>
-    <animateTransform attributeName="transform" type="rotate" from="0 990 190" to="360 990 190" dur="8s" repeatCount="indefinite"/>
-  </g>
-
-  <!-- avatar core -->
-  <circle cx="990" cy="190" r="86" fill="#0b0b0b" stroke="#FFD600" stroke-width="4"/>
-  <text x="990" y="214" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#FFD600">MZ</text>
-
-  <!-- floating code symbols -->
+  <!-- floating symbols -->
   <g font-family="Consolas, Menlo, monospace" font-size="26" font-weight="700" fill="#FFD600">
-    <text x="720" y="360" opacity="0.4">&lt;/&gt;
-      <animate attributeName="y" values="360;40;360" dur="10s" repeatCount="indefinite"/>
-    </text>
-    <text x="800" y="360" opacity="0.3">{ }
-      <animate attributeName="y" values="360;40;360" dur="13s" repeatCount="indefinite"/>
-    </text>
-    <text x="1150" y="360" opacity="0.4">01
-      <animate attributeName="y" values="360;60;360" dur="9s" repeatCount="indefinite"/>
-    </text>
-    <text x="1120" y="360" opacity="0.3">AI
-      <animate attributeName="y" values="360;50;360" dur="12s" repeatCount="indefinite"/>
-    </text>
+    <text x="760" y="380" opacity="0.35">&lt;/&gt;<animate attributeName="y" values="380;40;380" dur="10s" repeatCount="indefinite"/></text>
+    <text x="840" y="380" opacity="0.3">{ }<animate attributeName="y" values="380;40;380" dur="13s" repeatCount="indefinite"/></text>
+    <text x="1150" y="380" opacity="0.35">01<animate attributeName="y" values="380;60;380" dur="9s" repeatCount="indefinite"/></text>
+    <text x="1110" y="380" opacity="0.3">AI<animate attributeName="y" values="380;50;380" dur="12s" repeatCount="indefinite"/></text>
   </g>
 
   <!-- status pill -->
-  <rect x="70" y="36" width="250" height="36" rx="18" fill="none" stroke="#FFD600" stroke-width="1.5"/>
-  <circle cx="94" cy="54" r="5" fill="#FFD600">
-    <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
-  </circle>
-  <text x="112" y="59" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFD600" letter-spacing="2">OPEN FOR PROJECTS</text>
+  <rect x="60" y="34" width="250" height="36" rx="18" fill="none" stroke="#FFD600" stroke-width="1.5"/>
+  <circle cx="84" cy="52" r="5" fill="#FFD600"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+  <text x="102" y="57" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFD600" letter-spacing="2">OPEN FOR PROJECTS</text>
 
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <!-- name -->
-    <text x="70" y="150" font-size="72" font-weight="800" fill="#FFFFFF" letter-spacing="3" opacity="0">MUHAMMAD <tspan fill="#FFD600">ZAID</tspan>
-      <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
-    </text>
-    <rect x="70" y="170" width="0" height="5" rx="2.5" fill="#FFD600">
-      <animate attributeName="width" from="0" to="220" dur="1.2s" begin="0.4s" fill="freeze"/>
-    </rect>
+    <text x="60" y="150" font-size="70" font-weight="800" fill="#FFFFFF" letter-spacing="3" clip-path="url(#nm)">MUHAMMAD <tspan fill="#FFD600">ZAID</tspan></text>
+    <rect x="60" y="95" width="4" height="62" fill="#FFFFFF"><animate attributeName="x" from="60" to="880" dur="1.6s" fill="freeze"/><set attributeName="opacity" to="0" begin="1.7s"/></rect>
+    <rect x="60" y="170" width="0" height="5" rx="2.5" fill="#FFD600"><animate attributeName="width" from="0" to="220" dur="1s" begin="1.6s" fill="freeze"/></rect>
 
-    <!-- cycling roles -->
-    <text x="70" y="228" font-size="32" font-weight="700" fill="#FFD600" letter-spacing="2" opacity="0">WEB DEVELOPER
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" repeatCount="indefinite"/>
-    </text>
-    <text x="70" y="228" font-size="32" font-weight="700" fill="#FFD600" letter-spacing="2" opacity="0">MOBILE APP DEVELOPER
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" begin="3s" repeatCount="indefinite"/>
-    </text>
-    <text x="70" y="228" font-size="32" font-weight="700" fill="#FFD600" letter-spacing="2" opacity="0">AI &amp; AUTOMATION BUILDER
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" begin="6s" repeatCount="indefinite"/>
-    </text>
-    <text x="70" y="228" font-size="32" font-weight="700" fill="#FFD600" letter-spacing="2" opacity="0">SOFTWARE DEVELOPER
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.30;0.36;1" dur="12s" begin="9s" repeatCount="indefinite"/>
-    </text>
+    <g font-size="32" font-weight="700" fill="#FFD600" letter-spacing="2">
+      <text x="60" y="226" opacity="0">WEB DEVELOPER<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="12s" begin="2s" repeatCount="indefinite"/></text>
+      <text x="60" y="226" opacity="0">MOBILE APP DEVELOPER<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="12s" begin="5s" repeatCount="indefinite"/></text>
+      <text x="60" y="226" opacity="0">AI &amp; AUTOMATION BUILDER<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="12s" begin="8s" repeatCount="indefinite"/></text>
+      <text x="60" y="226" opacity="0">SOFTWARE DEVELOPER<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.21;0.25;1" dur="12s" begin="11s" repeatCount="indefinite"/></text>
+    </g>
 
-    <text x="70" y="275" font-size="20" fill="#FFFFFF" opacity="0">Turning ideas into fast, clean and scalable digital products
-      <animate attributeName="opacity" from="0" to="0.85" dur="1.2s" begin="1.5s" fill="freeze"/>
-    </text>
+    <text x="60" y="272" font-size="20" fill="#FFFFFF" opacity="0">Turning ideas into fast, clean and scalable digital products<animate attributeName="opacity" from="0" to="0.85" dur="1.2s" begin="1.8s" fill="freeze"/></text>
   </g>
 
   <!-- skill chips -->
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFD600" text-anchor="middle" letter-spacing="1.5">
-    <g opacity="0">
-      <rect x="70" y="312" width="90" height="34" rx="17" fill="none" stroke="#FFD600"/>
-      <text x="115" y="334">WEB</text>
-      <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2s" fill="freeze"/>
-    </g>
-    <g opacity="0">
-      <rect x="175" y="312" width="110" height="34" rx="17" fill="none" stroke="#FFD600"/>
-      <text x="230" y="334">MOBILE</text>
-      <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.3s" fill="freeze"/>
-    </g>
-    <g opacity="0">
-      <rect x="300" y="312" width="70" height="34" rx="17" fill="none" stroke="#FFD600"/>
-      <text x="335" y="334">AI</text>
-      <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.6s" fill="freeze"/>
-    </g>
-    <g opacity="0">
-      <rect x="385" y="312" width="160" height="34" rx="17" fill="none" stroke="#FFD600"/>
-      <text x="465" y="334">AUTOMATION</text>
-      <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.9s" fill="freeze"/>
-    </g>
+    <g opacity="0"><rect x="60" y="312" width="90" height="34" rx="17" fill="none" stroke="#FFD600"/><text x="105" y="334">WEB</text><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.2s" fill="freeze"/></g>
+    <g opacity="0"><rect x="165" y="312" width="110" height="34" rx="17" fill="none" stroke="#FFD600"/><text x="220" y="334">MOBILE</text><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.5s" fill="freeze"/></g>
+    <g opacity="0"><rect x="290" y="312" width="70" height="34" rx="17" fill="none" stroke="#FFD600"/><text x="325" y="334">AI</text><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.8s" fill="freeze"/></g>
+    <g opacity="0"><rect x="375" y="312" width="160" height="34" rx="17" fill="none" stroke="#FFD600"/><text x="455" y="334">AUTOMATION</text><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="3.1s" fill="freeze"/></g>
   </g>
 
-  <rect y="372" width="1200" height="8" fill="url(#bar)"/>
+  <rect y="392" width="1200" height="8" fill="url(#bar)"/>
 </svg>
