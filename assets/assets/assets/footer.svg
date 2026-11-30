@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140">
-  <rect width="1200" height="140" fill="#000000"/>
-  <path fill="#FFD600" fill-opacity="0.35" d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 T1500 70 T1800 70 L1800 140 L0 140 Z">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
+  <rect width="1200" height="240" fill="#000000"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="70" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="3">LET'S BUILD SOMETHING <tspan fill="#FFD600">GREAT</tspan>
+      <animate attributeName="opacity" values="1;0.6;1" dur="3s" repeatCount="indefinite"/>
+    </text>
+    <text x="600" y="108" font-size="18" fill="#BBBBBB">Message me on WhatsApp or email and let's talk about your project</text>
+  </g>
+
+  <path fill="#FFD600" fill-opacity="0.35" d="M0 150 Q150 110 300 150 T600 150 T900 150 T1200 150 T1500 150 T1800 150 L1800 240 L0 240 Z">
     <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite"/>
   </path>
-  <path fill="#FFD600" fill-opacity="0.9" d="M0 95 Q150 55 300 95 T600 95 T900 95 T1200 95 T1500 95 T1800 95 L1800 140 L0 140 Z">
+  <path fill="#FFD600" fill-opacity="0.9" d="M0 180 Q150 145 300 180 T600 180 T900 180 T1200 180 T1500 180 T1800 180 L1800 240 L0 240 Z">
     <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="6s" repeatCount="indefinite"/>
   </path>
 </svg>
