@@ -1,53 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
   <style>
     text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
     .g{opacity:0;animation:f .7s ease forwards}
     @keyframes f{to{opacity:1}}
     .c{fill:#0d0d0d;stroke:#FFD600;stroke-opacity:.3}
-    .b{fill:none;stroke:#FFD600;stroke-width:3;stroke-dasharray:110 1000;animation:d 6s linear infinite}
-    @keyframes d{to{stroke-dashoffset:-1110}}
-    .h{font-size:22px;font-weight:700;fill:#fff}
-    .p{font-size:17px;fill:#bbb}
-    .i{font-family:Consolas,Menlo,monospace;font-weight:800;font-size:19px;fill:#000;text-anchor:middle}
+    .b{fill:none;stroke:#FFD600;stroke-width:3;stroke-dasharray:90 1000;animation:d 7s linear infinite}
+    @keyframes d{to{stroke-dashoffset:-1000}}
+    .h{font-size:17px;font-weight:700;fill:#fff}
+    .p{font-size:14.5px;fill:#bbb}
+    .i{font-family:Consolas,Menlo,monospace;font-weight:800;font-size:13px;fill:#000;text-anchor:middle}
   </style>
-  <rect width="1200" height="520" fill="#000"/>
+  <rect width="1200" height="700" fill="#000"/>
   <text x="600" y="52" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" letter-spacing="4">WHAT I <tspan fill="#FFD600">BUILD</tspan></text>
   <rect x="540" y="66" width="120" height="4" rx="2" fill="#FFD600"/>
-
-  <g class="g" style="animation-delay:.1s" transform="translate(30,100)">
-    <rect class="c" width="360" height="190" rx="14"/><rect class="b" width="360" height="190" rx="14"/>
-    <circle cx="56" cy="62" r="28" fill="#FFD600"/><text class="i" x="56" y="69">&lt;/&gt;</text>
-    <text class="h" x="100" y="70">Web Applications</text>
-    <text class="p" x="30" y="125">Fast, secure, scalable apps</text><text class="p" x="30" y="150">built around your needs</text>
+  <text x="600" y="94" text-anchor="middle" font-size="17" fill="#bbb">AI, software, automation and business systems, all under one roof</text>
+  <g class="g" style="animation-delay:0.10s" transform="translate(30,120)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:0.0s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">AI</text>
+    <text class="h" x="80" y="52">AI Websites</text>
+    <text class="p" x="22" y="106">Smart sites with built-in AI</text><text class="p" x="22" y="130">features and automation</text>
   </g>
-  <g class="g" style="animation-delay:.3s" transform="translate(420,100)">
-    <rect class="c" width="360" height="190" rx="14"/><rect class="b" width="360" height="190" rx="14" style="animation-delay:1s"/>
-    <circle cx="56" cy="62" r="28" fill="#FFD600"/><text class="i" x="56" y="69">UI</text>
-    <text class="h" x="100" y="70">Websites &amp; Landing</text>
-    <text class="p" x="30" y="125">Modern, responsive and</text><text class="p" x="30" y="150">SEO-friendly design</text>
+  <g class="g" style="animation-delay:0.22s" transform="translate(320,120)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:1.1s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">AI</text>
+    <text class="h" x="80" y="52">AI Software</text>
+    <text class="p" x="22" y="106">Custom AI-powered products</text><text class="p" x="22" y="130">built around your business</text>
   </g>
-  <g class="g" style="animation-delay:.5s" transform="translate(810,100)">
-    <rect class="c" width="360" height="190" rx="14"/><rect class="b" width="360" height="190" rx="14" style="animation-delay:2s"/>
-    <circle cx="56" cy="62" r="28" fill="#FFD600"/><text class="i" x="56" y="69">APP</text>
-    <text class="h" x="100" y="70">Mobile Apps</text>
-    <text class="p" x="30" y="125">Android &amp; iOS apps with</text><text class="p" x="30" y="150">smooth user experience</text>
+  <g class="g" style="animation-delay:0.34s" transform="translate(610,120)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:2.2s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">BOT</text>
+    <text class="h" x="80" y="52">AI Agents &amp; Bots</text>
+    <text class="p" x="22" y="106">Support, sales and lead</text><text class="p" x="22" y="130">agents working 24/7</text>
   </g>
-  <g class="g" style="animation-delay:.7s" transform="translate(30,310)">
-    <rect class="c" width="360" height="190" rx="14"/><rect class="b" width="360" height="190" rx="14" style="animation-delay:3s"/>
-    <circle cx="56" cy="62" r="28" fill="#FFD600"/><text class="i" x="56" y="69">API</text>
-    <text class="h" x="100" y="70">Backend &amp; APIs</text>
-    <text class="p" x="30" y="125">Reliable servers, databases</text><text class="p" x="30" y="150">and integrations</text>
+  <g class="g" style="animation-delay:0.46s" transform="translate(900,120)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:3.3s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">RAG</text>
+    <text class="h" x="80" y="52">RAG Systems</text>
+    <text class="p" x="22" y="106">AI that answers from your</text><text class="p" x="22" y="130">own docs and data</text>
   </g>
-  <g class="g" style="animation-delay:.9s" transform="translate(420,310)">
-    <rect class="c" width="360" height="190" rx="14"/><rect class="b" width="360" height="190" rx="14" style="animation-delay:4s"/>
-    <circle cx="56" cy="62" r="28" fill="#FFD600"/><text class="i" x="56" y="69">AI</text>
-    <text class="h" x="100" y="70">AI &amp; Automation</text>
-    <text class="p" x="30" y="125">Chatbots and workflows</text><text class="p" x="30" y="150">that save you hours</text>
+  <g class="g" style="animation-delay:0.58s" transform="translate(30,310)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:4.4s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">FLOW</text>
+    <text class="h" x="80" y="52">Automation</text>
+    <text class="p" x="22" y="106">n8n, Make and Zapier</text><text class="p" x="22" y="130">workflows that save hours</text>
   </g>
-  <g class="g" style="animation-delay:1.1s" transform="translate(810,310)">
-    <rect class="c" width="360" height="190" rx="14"/><rect class="b" width="360" height="190" rx="14" style="animation-delay:5s"/>
-    <circle cx="56" cy="62" r="28" fill="#FFD600"/><text class="i" x="56" y="69">FIX</text>
-    <text class="h" x="100" y="70">Fixes &amp; Upgrades</text>
-    <text class="p" x="30" y="125">Bug fixing, speed tuning</text><text class="p" x="30" y="150">and ongoing maintenance</text>
+  <g class="g" style="animation-delay:0.70s" transform="translate(320,310)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:5.5s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">CRM</text>
+    <text class="h" x="80" y="52">CRM Systems</text>
+    <text class="p" x="22" y="106">Track leads, clients and</text><text class="p" x="22" y="130">sales in one place</text>
+  </g>
+  <g class="g" style="animation-delay:0.82s" transform="translate(610,310)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:0.0s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">SAAS</text>
+    <text class="h" x="80" y="52">SaaS &amp; MVPs</text>
+    <text class="p" x="22" y="106">From idea to launch,</text><text class="p" x="22" y="130">built to scale</text>
+  </g>
+  <g class="g" style="animation-delay:0.94s" transform="translate(900,310)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:1.1s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">WEB</text>
+    <text class="h" x="80" y="52">Web Applications</text>
+    <text class="p" x="22" y="106">Fast, secure and</text><text class="p" x="22" y="130">scalable web apps</text>
+  </g>
+  <g class="g" style="animation-delay:1.06s" transform="translate(30,500)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:2.2s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">SITE</text>
+    <text class="h" x="80" y="52">Websites &amp; Stores</text>
+    <text class="p" x="22" y="106">Business sites, landing</text><text class="p" x="22" y="130">pages and e-commerce</text>
+  </g>
+  <g class="g" style="animation-delay:1.18s" transform="translate(320,500)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:3.3s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">APP</text>
+    <text class="h" x="80" y="52">Mobile Apps</text>
+    <text class="p" x="22" y="106">Android and iOS apps</text><text class="p" x="22" y="130">with smooth experience</text>
+  </g>
+  <g class="g" style="animation-delay:1.30s" transform="translate(610,500)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:4.4s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">DASH</text>
+    <text class="h" x="80" y="52">Dashboards &amp; ERP</text>
+    <text class="p" x="22" y="106">Admin panels and</text><text class="p" x="22" y="130">internal business tools</text>
+  </g>
+  <g class="g" style="animation-delay:1.42s" transform="translate(900,500)">
+    <rect class="c" width="270" height="170" rx="14"/><rect class="b" width="270" height="170" rx="14" style="animation-delay:5.5s"/>
+    <circle cx="44" cy="46" r="24" fill="#FFD600"/><text class="i" x="44" y="51">API</text>
+    <text class="h" x="80" y="52">APIs &amp; Support</text>
+    <text class="p" x="22" y="106">Backend, integrations,</text><text class="p" x="22" y="130">fixes and maintenance</text>
   </g>
 </svg>
