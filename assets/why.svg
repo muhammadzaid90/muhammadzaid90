@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <style>
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+    .g{opacity:0;animation:f .7s ease forwards}
+    @keyframes f{to{opacity:1}}
+    .c{fill:#0d0d0d;stroke:#FFD600;stroke-opacity:.3}
+    .h{font-size:21px;font-weight:700;fill:#fff}
+    .p{font-size:16px;fill:#bbb}
+    .pu{animation:pl 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pl{50%{transform:scale(1.15)}}
+  </style>
+  <rect width="1200" height="420" fill="#000"/>
+  <text x="600" y="52" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" letter-spacing="4">WHY CLIENTS <tspan fill="#FFD600">CHOOSE ME</tspan></text>
+  <rect x="540" y="66" width="120" height="4" rx="2" fill="#FFD600"/>
+  <g class="g" style="animation-delay:0.10s" transform="translate(30,100)">
+    <rect class="c" width="360" height="120" rx="14"/>
+    <circle class="pu" cx="50" cy="60" r="26" fill="#FFD600" style="animation-delay:0.0s"/>
+    <path d="M38 60 L47 70 L63 50" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="96" y="56">Clean, scalable code</text><text class="p" x="96" y="84">Easy to read, easy to grow</text>
+  </g>
+  <g class="g" style="animation-delay:0.25s" transform="translate(420,100)">
+    <rect class="c" width="360" height="120" rx="14"/>
+    <circle class="pu" cx="50" cy="60" r="26" fill="#FFD600" style="animation-delay:0.4s"/>
+    <path d="M38 60 L47 70 L63 50" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="96" y="56">Clear communication</text><text class="p" x="96" y="84">Regular progress updates</text>
+  </g>
+  <g class="g" style="animation-delay:0.40s" transform="translate(810,100)">
+    <rect class="c" width="360" height="120" rx="14"/>
+    <circle class="pu" cx="50" cy="60" r="26" fill="#FFD600" style="animation-delay:0.8s"/>
+    <path d="M38 60 L47 70 L63 50" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="96" y="56">On-time delivery</text><text class="p" x="96" y="84">Agreed scope and milestones</text>
+  </g>
+  <g class="g" style="animation-delay:0.55s" transform="translate(30,250)">
+    <rect class="c" width="360" height="120" rx="14"/>
+    <circle class="pu" cx="50" cy="60" r="26" fill="#FFD600" style="animation-delay:1.2s"/>
+    <path d="M38 60 L47 70 L63 50" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="96" y="56">Full ownership</text><text class="p" x="96" y="84">From first idea to live product</text>
+  </g>
+  <g class="g" style="animation-delay:0.70s" transform="translate(420,250)">
+    <rect class="c" width="360" height="120" rx="14"/>
+    <circle class="pu" cx="50" cy="60" r="26" fill="#FFD600" style="animation-delay:1.6s"/>
+    <path d="M38 60 L47 70 L63 50" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="96" y="56">Business-focused</text><text class="p" x="96" y="84">Built around your goals</text>
+  </g>
+  <g class="g" style="animation-delay:0.85s" transform="translate(810,250)">
+    <rect class="c" width="360" height="120" rx="14"/>
+    <circle class="pu" cx="50" cy="60" r="26" fill="#FFD600" style="animation-delay:2.0s"/>
+    <path d="M38 60 L47 70 L63 50" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="h" x="96" y="56">Support after launch</text><text class="p" x="96" y="84">Help when you need it</text>
+  </g>
+</svg>
