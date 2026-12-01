@@ -11,7 +11,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
 ## About Me
 
@@ -27,23 +27,23 @@ I'm **Muhammad Zaid**, a software developer who builds web apps, mobile apps, an
 
 </div>
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
-<img src="assets/services.svg" width="100%" alt="What I build: web applications, websites, mobile apps, backend and APIs, AI and automation, fixes and upgrades" />
+<img src="assets/assets/services.svg" width="100%" alt="What I build: web applications, websites, mobile apps, backend and APIs, AI and automation, fixes and upgrades" />
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
-<img src="assets/problems.svg" width="100%" alt="Problems I solve: from no technical team to scattered data, with a clear solution for each" />
+<img src="assets/assets/problems.svg" width="100%" alt="Problems I solve: from no technical team to scattered data, with a clear solution for each" />
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack: frontend, backend, databases, mobile, AI and automation, tools and DevOps" />
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
-<img src="assets/process.svg" width="100%" alt="How we work: discuss, plan, build, launch, support" />
+<img src="assets/assets/assets/process.svg" width="100%" alt="How we work: discuss, plan, build, launch, support" />
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
 ## FAQ
 
@@ -65,7 +65,7 @@ Yes. I can build from scratch, or fix, upgrade, and scale an existing project.
 Through WhatsApp or email, with regular updates so you always see progress.
 </details>
 
-<img src="assets/divider.svg" width="100%" height="8" alt="" />
+<img src="assets/assets/divider.svg" width="100%" height="8" alt="" />
 
 <div align="center">
 
@@ -76,4 +76,4 @@ Through WhatsApp or email, with regular updates so you always see progress.
 
 </div>
 
-<img src="assets/footer.svg" width="100%" alt="Let's build something great" />
+<img src="assets/assets/assets/footer.svg" width="100%" alt="Let's build something great" />
